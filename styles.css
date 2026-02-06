@@ -1,0 +1,22 @@
+.styled-table {
+  width: 400px;
+  height: 300px;
+  border-collapse: collapse;
+}
+
+.styled-table td {
+  border: 2px solid #000;
+}
+.yellow {
+  background-color: yellow;
+}
+.red {
+  background-color: red;
+}
+.black {
+  background-color: black;
+  color: white;
+}
+.blue {
+  background-color: blue;
+}
